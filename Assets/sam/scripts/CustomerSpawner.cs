@@ -1,19 +1,25 @@
 using NUnit.Framework;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 public class CustomerSpawner : MonoBehaviour
 {
     public List<GameObject> customer = new List<GameObject>();
-    public List<GameObject> activeCustomers = new List<GameObject>();
     public List<Customer> currentCus = new List<Customer>();
     public List<Transform> transforms = new List<Transform>();
     public List<bool> posCheck = new List<bool>();
     public int customerCount;
+    public int compCus;
+    [SerializeField] TextMeshProUGUI countText;
+    private DayManager dayManager;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
-        
+        Debug.Log("START");
+        dayManager = FindAnyObjectByType<DayManager>();
     }
 
     private void OnMouseUpAsButton()
@@ -37,7 +43,8 @@ public class CustomerSpawner : MonoBehaviour
 
             currentCus.Add(newCus.GetComponent<Customer>());
             newCus.GetComponent<Customer>().SetPositon(0);
-            
+            Debug.Log("ADD CUSTOMER");
+            dayManager.cusLeftToSpawn--;
            
         }
     }
@@ -60,9 +67,21 @@ public class CustomerSpawner : MonoBehaviour
         }
     }
 
-    public void RemoveCustomer(Customer c) { 
-    
-        currentCus.Remove(c);
-        posCheck[c.cusPosition] = false;
+    public void RemoveCustomer(Customer c){
+
+        if (c.timedOut == false){
+
+            compCus++;
+            countText.text = compCus.ToString();
+        }
+        else if (c.timedOut == true){
+
+            dayManager.wrongCusToday++;
+        }
+
+            dayManager.cusLeft--;
+            currentCus.Remove(c);
+            posCheck[c.cusPosition] = false;
     }
 }
+

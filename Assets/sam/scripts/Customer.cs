@@ -9,6 +9,7 @@ public class Customer : MonoBehaviour
     [SerializeField] Image timeImg;
     [SerializeField] float countDownTime;
     float countDownMaxTime;
+    public bool timedOut = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start(){
 
@@ -24,6 +25,7 @@ public class Customer : MonoBehaviour
         }
         else if (countDownTime <= 0){
 
+            timedOut = true;
             customerSpawner.RemoveCustomer(this);
             Destroy(gameObject);
         }
@@ -34,6 +36,7 @@ public class Customer : MonoBehaviour
 
     private void OnMouseUpAsButton(){
 
+        timedOut = false;
         customerSpawner.RemoveCustomer(this);
         Destroy(gameObject);
     }
