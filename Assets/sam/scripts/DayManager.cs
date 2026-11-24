@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 
 public class DayManager : MonoBehaviour
@@ -12,6 +13,14 @@ public class DayManager : MonoBehaviour
     private Coroutine TSC;
     private bool endDay;
     public int wrongCusToday;
+    public int rightCusToday;
+    [SerializeField] TextMeshProUGUI totCountText;
+    [SerializeField] TextMeshProUGUI sucCountText;
+    [SerializeField] TextMeshProUGUI failCountText;
+    [SerializeField] TextMeshProUGUI dayText;
+
+
+
 
     private void Awake(){
         
@@ -52,6 +61,12 @@ public class DayManager : MonoBehaviour
             StopCoroutine(TSC);
             pannel.SetActive(true);
             //display info
+            totCountText.text = CustomerSpawner.compCus.ToString();
+            sucCountText.text = rightCusToday.ToString();
+            failCountText.text = wrongCusToday.ToString();
+            dayText.text = currDay.ToString();
+            rightCusToday = 0;
+            wrongCusToday = 0;
             dayCusAmount++;
             cusLeft = dayCusAmount;
             cusLeftToSpawn = dayCusAmount;

@@ -73,6 +73,7 @@ public class CustomerSpawner : MonoBehaviour
 
             compCus++;
             countText.text = compCus.ToString();
+            dayManager.rightCusToday++;
         }
         else if (c.timedOut == true){
 
