@@ -10,10 +10,16 @@ public class Customer : MonoBehaviour
     [SerializeField] float countDownTime;
     float countDownMaxTime;
     public bool timedOut = false;
+    DayManager DayManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start(){
 
         customerSpawner = FindAnyObjectByType<CustomerSpawner>();
+        DayManager = FindAnyObjectByType<DayManager>();
+        if (DayManager.currDay > 5){
+
+            countDownTime -= 5;
+        }
         countDownMaxTime = countDownTime;
     }
 
@@ -32,6 +38,14 @@ public class Customer : MonoBehaviour
 
         float newWidth = (float)countDownTime / countDownMaxTime;
         timeImg.fillAmount = newWidth;
+        if (newWidth > 0.5f){
+
+            timeImg.color = Color.Lerp(Color.yellow, Color.green, ((newWidth - 0.5f) * 2));
+        }
+        else if (newWidth < 0.5f){
+
+            timeImg.color = Color.Lerp(Color.red, Color.yellow, (newWidth*2));
+        }
     }
 
     private void OnMouseUpAsButton(){
