@@ -5,9 +5,11 @@ using UnityEngine;
 public class GameManager : MonoBehaviour
 {
     public List<GameObject> burgerIngredients;
-    public GameObject stoveInteractUI;
+    public GameObject grillInteractUI;
+    public GameObject cuttingboardInteractUI;
     private void Start ()
     {
-        stoveInteractUI.SetActive( false );
+        grillInteractUI.SetActive( false );
+        cuttingboardInteractUI.SetActive( false );
     }
 }

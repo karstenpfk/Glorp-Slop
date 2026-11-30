@@ -7,12 +7,18 @@ public class Interactor : MonoBehaviour
     {
         if ( other.gameObject.CompareTag( "Stove" ) )
         {
-            Debug.Log( "stove touched" );
-            gameManager.stoveInteractUI.SetActive( true );
+            gameManager.grillInteractUI.SetActive( true );
+        }
+        if ( other.gameObject.CompareTag( "Cuttingboard" ) )
+        {
+            gameManager.cuttingboardInteractUI.SetActive( true );
         }
     }
     private void OnTriggerExit ( Collider other )
     {
-        gameManager.stoveInteractUI.SetActive( false );
+        gameManager.grillInteractUI.SetActive( false );
+        gameManager.cuttingboardInteractUI.SetActive( false );
+
     }
+
 }
