@@ -891,9 +891,49 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 1075754985}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionId
+      value: 851f382a-c384-4085-9a7f-8ae6d81d54dc
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_ActionName
+      value: 'Gameplay/Exit[/Wiimote/b,/Wiimote1/b]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1378389381}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Exit
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PlayerMovement, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7850315268505267821, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 8256564874332592571, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
       propertyPath: playerSpeed
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8632507380505536425, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
       propertyPath: m_Mass
@@ -1345,6 +1385,17 @@ MonoBehaviour:
     y: 0
     width: 1
     height: 1
+--- !u!114 &1378389381 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8256564874332592571, guid: a6361b950b8b52d4da8dc740720c2408, type: 3}
+  m_PrefabInstance: {fileID: 990110244}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48bb48af652b67e4ca020f8f3317190f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
 --- !u!1 &1423301651 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6483436230785917755, guid: e8a83c6bbe0c6f84e83c7d21ccf62135, type: 3}

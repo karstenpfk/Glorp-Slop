@@ -11,7 +11,6 @@ public class WiimoteBridge : MonoBehaviour
 
     void Start ()
     {
-        // Find the connected Wii Remote
         WiimoteManager.FindWiimotes();
 
         if ( WiimoteManager.Wiimotes.Count == 0 )
@@ -24,17 +23,12 @@ public class WiimoteBridge : MonoBehaviour
 
         device = InputSystem.AddDevice<WiimoteDevice>();
 
-        remote.SendDataReportMode( InputDataType.REPORT_BUTTONS_ACCEL_EXT16 );
-
-        // Request button data
         remote.SendDataReportMode(
-        InputDataType.REPORT_BUTTONS_ACCEL_EXT16
+            InputDataType.REPORT_BUTTONS_ACCEL_EXT16
         );
 
         Debug.Log( "Wiimote Input System bridge ready!" );
     }
-
-
 
     void Update ()
     {
@@ -49,7 +43,6 @@ public class WiimoteBridge : MonoBehaviour
         }
         while ( result > 0 );
 
-        // Check extension status
         string status = remote.current_ext.ToString();
 
         if ( status != lastExtensionStatus )
@@ -60,9 +53,15 @@ public class WiimoteBridge : MonoBehaviour
 
         WiimoteState state = new WiimoteState();
 
+        // A = Interact
         if ( remote.Button.a )
             state.buttons |= 1u;
 
+        // B = Exit
+        if ( remote.Button.b )
+            state.buttons |= 2u;
+
+        // Nunchuk movement
         if ( remote.Nunchuck != null )
         {
             float[ ] stick = remote.Nunchuck.GetStick01();
@@ -70,16 +69,17 @@ public class WiimoteBridge : MonoBehaviour
             float x = ( stick[ 0 ] - 0.5f ) * 2f;
             float y = ( stick[ 1 ] - 0.5f ) * 2f;
 
-            // Deadzone
             if ( Mathf.Abs( x ) < 0.15f ) x = 0f;
             if ( Mathf.Abs( y ) < 0.15f ) y = 0f;
 
             state.nunchuckStick = new Vector2( x, y );
         }
 
-        // Always send state, even if Nunchuk isn't detected
         InputSystem.QueueStateEvent( device, state );
+        if ( device.a.wasPressedThisFrame )
+            Debug.Log( "WIIMOTE A - INTERACT" );
+
+        if ( device.b.wasPressedThisFrame )
+            Debug.Log( "WIIMOTE B - EXIT" );
     }
-
-
 }
