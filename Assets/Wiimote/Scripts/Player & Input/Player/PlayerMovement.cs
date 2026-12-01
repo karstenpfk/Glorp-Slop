@@ -1,18 +1,32 @@
 
 using UnityEngine;
 using UnityEngine.InputSystem;
+using WiimoteApi;
 
 [RequireComponent( typeof( Rigidbody ) )]
 public class PlayerMovement : MonoBehaviour
 {
+    private WiimoteDevice wiimote;
     [SerializeField] private float playerSpeed = 5f;
 
     private GameManager gameManager;
     private Rigidbody rb;
     private Vector2 movement;
 
+    private void Update ()
+    {
+        if ( wiimote == null )
+            return;
+
+        if ( wiimote.a.wasPressedThisFrame )
+            Interact();
+
+        if ( wiimote.b.wasPressedThisFrame )
+            Exit();
+    }
     private void Awake ()
     {
+        wiimote = InputSystem.GetDevice<WiimoteDevice>();
         rb = GetComponent<Rigidbody>();
         gameManager = FindFirstObjectByType<GameManager>();
     }

@@ -5,14 +5,20 @@ public class Interactor : MonoBehaviour
     [SerializeField] private GameManager gameManager;
     private void OnTriggerEnter ( Collider other )
     {
-        if ( other.gameObject.CompareTag( "Stove" ) )
+        if ( other.gameObject.CompareTag( "Grill" ) )
         {
-            Debug.Log( "stove touched" );
-            gameManager.stoveInteractUI.SetActive( true );
+            gameManager.grillInteractUI.SetActive( true );
+        }
+        if ( other.gameObject.CompareTag( "Cuttingboard" ) )
+        {
+            gameManager.cuttingboardInteractUI.SetActive( true );
         }
     }
     private void OnTriggerExit ( Collider other )
     {
-        gameManager.stoveInteractUI.SetActive( false );
+        gameManager.grillInteractUI.SetActive( false );
+        gameManager.cuttingboardInteractUI.SetActive( false );
+
     }
+
 }

@@ -7,10 +7,10 @@ public class WiimoteBridge : MonoBehaviour
 {
     private Wiimote remote;
     private WiimoteDevice device;
+    private string lastExtensionStatus = "";
 
     void Start ()
     {
-        // Find the connected Wii Remote
         WiimoteManager.FindWiimotes();
 
         if ( WiimoteManager.Wiimotes.Count == 0 )
@@ -23,11 +23,8 @@ public class WiimoteBridge : MonoBehaviour
 
         device = InputSystem.AddDevice<WiimoteDevice>();
 
-        remote.SendDataReportMode( InputDataType.REPORT_BUTTONS_ACCEL_EXT16 );
-
-        // Request button data
         remote.SendDataReportMode(
-        InputDataType.REPORT_BUTTONS_ACCEL_EXT16
+            InputDataType.REPORT_BUTTONS_ACCEL_EXT16
         );
 
         Debug.Log( "Wiimote Input System bridge ready!" );
@@ -36,8 +33,7 @@ public class WiimoteBridge : MonoBehaviour
     void Update ()
     {
         if ( remote == null || device == null )
-            if ( remote == null || device == null )
-                return;
+            return;
 
         int result;
 
@@ -47,29 +43,43 @@ public class WiimoteBridge : MonoBehaviour
         }
         while ( result > 0 );
 
-        if ( remote.current_ext != ExtensionController.NUNCHUCK )
+        string status = remote.current_ext.ToString();
+
+        if ( status != lastExtensionStatus )
         {
-            Debug.Log( "Extension status: " + remote.current_ext );
-            return;
+            Debug.Log( "Extension status changed: " + status );
+            lastExtensionStatus = status;
         }
-
-        Debug.Log( "NUNCHUK CONNECTED!" );
-
-        float[ ] stick = remote.Nunchuck.GetStick01();
-
-        float x = ( stick[ 0 ] - 0.5f ) * 2f;
-        float y = ( stick[ 1 ] - 0.5f ) * 2f;
-        // Deadzone
-        if ( Mathf.Abs( x ) < 0.15f ) x = 0f;
-        if ( Mathf.Abs( y ) < 0.15f ) y = 0f;
 
         WiimoteState state = new WiimoteState();
 
+        // A = Interact
         if ( remote.Button.a )
             state.buttons |= 1u;
 
-        state.nunchuckStick = new Vector2( x, y );
+        // B = Exit
+        if ( remote.Button.b )
+            state.buttons |= 2u;
+
+        // Nunchuk movement
+        if ( remote.Nunchuck != null )
+        {
+            float[ ] stick = remote.Nunchuck.GetStick01();
+
+            float x = ( stick[ 0 ] - 0.5f ) * 2f;
+            float y = ( stick[ 1 ] - 0.5f ) * 2f;
+
+            if ( Mathf.Abs( x ) < 0.15f ) x = 0f;
+            if ( Mathf.Abs( y ) < 0.15f ) y = 0f;
+
+            state.nunchuckStick = new Vector2( x, y );
+        }
 
         InputSystem.QueueStateEvent( device, state );
+        if ( device.a.wasPressedThisFrame )
+            Debug.Log( "WIIMOTE A - INTERACT" );
+
+        if ( device.b.wasPressedThisFrame )
+            Debug.Log( "WIIMOTE B - EXIT" );
     }
 }

@@ -17,6 +17,16 @@
                     "priority": 0
                 },
                 {
+                    "name": "Exit",
+                    "type": "Button",
+                    "id": "851f382a-c384-4085-9a7f-8ae6d81d54dc",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
                     "name": "Move",
                     "type": "Value",
                     "id": "d02585ef-61ef-4e79-8cb7-049a72ac41cc",
@@ -47,6 +57,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "bc15864e-6d1c-4b4b-8645-812bee0183b7",
+                    "path": "<Wiimote>/b",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Exit",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
