@@ -5,7 +5,7 @@ public class Interactor : MonoBehaviour
     [SerializeField] private GameManager gameManager;
     private void OnTriggerEnter ( Collider other )
     {
-        if ( other.gameObject.CompareTag( "Stove" ) )
+        if ( other.gameObject.CompareTag( "Grill" ) )
         {
             gameManager.grillInteractUI.SetActive( true );
         }

@@ -22,6 +22,11 @@ public class PlayerMovement : MonoBehaviour
         Debug.Log( "Interact pressed!" );
     }
 
+    public void Exit ()
+    {
+        Debug.Log( "Exit pressed!" );
+    }
+
     public void Move ( InputAction.CallbackContext context )
     {
         movement = context.ReadValue<Vector2>();

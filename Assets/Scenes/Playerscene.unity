@@ -1138,7 +1138,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   burgerIngredients: []
-  grillInteractUI: {fileID: 0}
+  grillInteractUI: {fileID: 316966091}
   cuttingboardInteractUI: {fileID: 1199558487}
 --- !u!1 &1090209974 stripped
 GameObject:

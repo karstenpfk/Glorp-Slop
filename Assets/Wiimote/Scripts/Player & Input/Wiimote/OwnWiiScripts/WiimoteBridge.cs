@@ -7,6 +7,7 @@ public class WiimoteBridge : MonoBehaviour
 {
     private Wiimote remote;
     private WiimoteDevice device;
+    private string lastExtensionStatus = "";
 
     void Start ()
     {
@@ -33,9 +34,10 @@ public class WiimoteBridge : MonoBehaviour
         Debug.Log( "Wiimote Input System bridge ready!" );
     }
 
+
+
     void Update ()
     {
-        if ( remote == null || device == null )
         if ( remote == null || device == null )
             return;
 
@@ -47,31 +49,37 @@ public class WiimoteBridge : MonoBehaviour
         }
         while ( result > 0 );
 
-        if ( remote.Nunchuck == null )
-        {
-            Debug.Log( "Waiting for Nunchuk..." );
-            return;
-        }
-        else
-        {
-            Debug.Log( "Nunchuk detected!" );
-        }
+        // Check extension status
+        string status = remote.current_ext.ToString();
 
-        float[ ] stick = remote.Nunchuck.GetStick01();
-
-        float x = ( stick[ 0 ] - 0.5f ) * 2f;
-        float y = ( stick[ 1 ] - 0.5f ) * 2f;
-        // Deadzone
-        if ( Mathf.Abs( x ) < 0.15f ) x = 0f;
-        if ( Mathf.Abs( y ) < 0.15f ) y = 0f;
+        if ( status != lastExtensionStatus )
+        {
+            Debug.Log( "Extension status changed: " + status );
+            lastExtensionStatus = status;
+        }
 
         WiimoteState state = new WiimoteState();
 
         if ( remote.Button.a )
             state.buttons |= 1u;
 
-        state.nunchuckStick = new Vector2( x, y );
+        if ( remote.Nunchuck != null )
+        {
+            float[ ] stick = remote.Nunchuck.GetStick01();
 
+            float x = ( stick[ 0 ] - 0.5f ) * 2f;
+            float y = ( stick[ 1 ] - 0.5f ) * 2f;
+
+            // Deadzone
+            if ( Mathf.Abs( x ) < 0.15f ) x = 0f;
+            if ( Mathf.Abs( y ) < 0.15f ) y = 0f;
+
+            state.nunchuckStick = new Vector2( x, y );
+        }
+
+        // Always send state, even if Nunchuk isn't detected
         InputSystem.QueueStateEvent( device, state );
     }
+
+
 }
