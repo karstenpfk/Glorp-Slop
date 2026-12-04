@@ -9,7 +9,6 @@ public class BurgerMiniGame : MonoBehaviour
     [SerializeField] float countDownTime;
     [SerializeField] Transform point1;
     [SerializeField] Transform point2;
-    [SerializeField] Transform point3;
     [SerializeField] GameObject bouwnse;
     float countDownMaxTime;
     bool forward;
@@ -42,18 +41,7 @@ public class BurgerMiniGame : MonoBehaviour
 
         float newWidth = (float)countDownTime / countDownMaxTime;
         bouwnse.transform.rotation = Quaternion.Lerp(point2.rotation, point1.rotation, newWidth);
-        //if (newWidth > 0.5f){
-
-        //    bouwnse.transform.position = Vector3.Lerp(point3.position, point1.position, ((newWidth - 0.5f) * 2));
-        //    bouwnse.transform.rotation = Quaternion.Lerp(point3.rotation, point1.rotation, ((newWidth - 0.5f) * 2));
-        //}
-        //else if (newWidth < 0.5f){
-
-        //    bouwnse.transform.position = Vector3.Lerp(point2.position, point3.position, (newWidth * 2));
-        //    bouwnse.transform.rotation = Quaternion.Lerp(point2.rotation, point3.rotation, (newWidth* 2));
-
-        //}
-
+       
         if (Keyboard.current.aKey.wasPressedThisFrame){
 
             BurgerFlip(newWidth);
