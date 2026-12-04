@@ -7,7 +7,8 @@ using WiimoteApi;
 public class PlayerMovement : MonoBehaviour
 {
     private WiimoteDevice wiimote;
-    [SerializeField] private float playerSpeed = 5f;
+    [SerializeField] private float playerSpeed;
+    [SerializeField] private float rotationSpeed;
 
     private GameManager gameManager;
     private Rigidbody rb;
@@ -55,6 +56,12 @@ public class PlayerMovement : MonoBehaviour
     private void FixedUpdate ()
     {
         Vector3 direction = new Vector3( movement.x, 0f, movement.y );
+
+        if ( direction != Vector3.zero )
+        {
+            Quaternion targetRotation = Quaternion.LookRotation( direction, Vector3.up );
+            rb.rotation = Quaternion.Slerp( rb.rotation, targetRotation, rotationSpeed * Time.fixedDeltaTime );
+        }
 
         rb.MovePosition(
             rb.position + direction * playerSpeed * Time.fixedDeltaTime
