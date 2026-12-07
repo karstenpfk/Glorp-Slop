@@ -1,0 +1,1412 @@
+fileFormatVersion: 2
+guid: 1f4fec7299de3134eb6d0709b1775c92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4121530865609837313
+    second: owl-cat-spritesheet_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b8b774c7e923930800000000000000
+      internalID: 4121530865609837313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210d3fe3674d4834e921486cbc74419d
+      internalID: 1675913473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f85ff1756b2dfb47bbfe2d22995e6c8
+      internalID: -115501941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d220c767da7a8e47853eddd2b11c8c3
+      internalID: -716449859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102f6da57a6e1c542b6160f08992dc2f
+      internalID: 1180558024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 752fcb5a7ee623c4a9dac8504bf0ba28
+      internalID: 321426938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 3304
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2c965ebace8ea409a31b1defae0d0e
+      internalID: 197905592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc9049db997774469839c57c19f98e8
+      internalID: -1309237896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aefd42e3d39ddb458223fbd43528237
+      internalID: 1991809906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7e30836eb5cd1841998b469fd8fadbf
+      internalID: -584096192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619d0e96eca51e54d92927f739c8d3e8
+      internalID: 1617921466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ebba9f0aa1edac41be91af7294717e7
+      internalID: -780258124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2d791eeae2e9c4f81d067b9e3e020f
+      internalID: 1163065805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 2832
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b2b28c6d142b4f4bafe573fa541b48e
+      internalID: -1458170837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6721dc34680c22f46962fbc778745ee5
+      internalID: 1231171505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 647b6129f0e535f4b8cd9e043d2e3539
+      internalID: -384729571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43b786177cf67b4d87e120ca89fec4f
+      internalID: -1918565153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8125c55c317389049870e0baee430426
+      internalID: 1587758848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6709b77100fbf445a18cf98e8cdc0e8
+      internalID: 1507501671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb790d8d612036744b416fc4130e0edb
+      internalID: -1089909796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 2360
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef8d4a945e3d0944948b0527c5421f6
+      internalID: 279621763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3ae8843de83a64f84485d5c8196a82
+      internalID: -2131971713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d09bd45fbc070f488ac93922d7d0f5c
+      internalID: 1533126131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc076ac50024c04f86434e50b8a6653
+      internalID: -725005975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b907dd9e3c1bd694d95c2559cd02c859
+      internalID: -1219027231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74e9677187cc6ab43ad956b1aebd325f
+      internalID: 118843454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12aba9656ca61db44989e38c1743de12
+      internalID: -1482251186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 1888
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5dd79e0bc477f4189349cff3d15cc6
+      internalID: 1474102584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f8758633c234f4cbf2426e42a4ae0e
+      internalID: 422739767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c0e899c4b59f4b4faec8f6729eeb484
+      internalID: -1625855192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e9e22aa987d4e48bd472f70e6c2cd6
+      internalID: 457261645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b065087b3d18a14c8137fafdf85b13a
+      internalID: -1721890419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bba35d6427c8f74490dcf0b8020caa7
+      internalID: -150955191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863df40129f3c3646904b5ac1c9ca221
+      internalID: 583957621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 1416
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3b070af4ac0804791ed88e231736ca
+      internalID: 831432669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c606d6568c54c42afa4b3e189d840b
+      internalID: 461535084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 286953cc3f6aea64cb8365d85d3df2d0
+      internalID: -2059608576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63ce6f0e9fc3d54d9752c6c56b9baa1
+      internalID: 1121691998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 986ee7517d0c2c74fbaa2b300b9b46db
+      internalID: 214366449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e670d053457994643803a22991db68d3
+      internalID: 987874588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86fad52c97a988141acac4f5b899ea6f
+      internalID: -2104459737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 944
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e0c941b70f1c24439837d883067ca75
+      internalID: 2028972518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b04fd4c61d2824a843fae8438cb77e
+      internalID: 1573282716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6820607f13172494b937754c55281aa1
+      internalID: 1556305309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49dd32dee9468ae4ea02d0e0e4a6ad40
+      internalID: -1128574334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_45
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8083b3afb226f7d43aa3baaca3aa0b00
+      internalID: -366213554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_46
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f890cdc2e6259e14197205d579efae27
+      internalID: 1644856175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_47
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46f8a77244a242d478b27a6dff1d8db9
+      internalID: 154200276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_48
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 472
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c9aa8145cecdb48a6a886df9979b49
+      internalID: -2104940038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8398830f8020e4f40906f51545d7ad57
+      internalID: 1000953428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_50
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50545f09423782d49b36f13833322649
+      internalID: -402220149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_51
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45db1decd022c2649938302c25e14fed
+      internalID: -142785042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_52
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375d9d870b45bba45ae1971a03752122
+      internalID: -803000522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_53
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef43cf23586b6754d83063410e6a1405
+      internalID: 830138466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_54
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5fcb134d5a4ca442a3de066a1a55233
+      internalID: 476708279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: owl-cat-spritesheet_55
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 0
+        width: 498
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e470ba1f5ffdf494389fcce6480a4076
+      internalID: 454696016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 27b5ec3204ae45f46ae708f719accb32
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":498.0,"y":472.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      owl-cat-spritesheet_0: 4121530865609837313
+      owl-cat-spritesheet_1: 1675913473
+      owl-cat-spritesheet_10: 1617921466
+      owl-cat-spritesheet_11: -780258124
+      owl-cat-spritesheet_12: 1163065805
+      owl-cat-spritesheet_13: -1458170837
+      owl-cat-spritesheet_14: 1231171505
+      owl-cat-spritesheet_15: -384729571
+      owl-cat-spritesheet_16: -1918565153
+      owl-cat-spritesheet_17: 1587758848
+      owl-cat-spritesheet_18: 1507501671
+      owl-cat-spritesheet_19: -1089909796
+      owl-cat-spritesheet_2: -115501941
+      owl-cat-spritesheet_20: 279621763
+      owl-cat-spritesheet_21: -2131971713
+      owl-cat-spritesheet_22: 1533126131
+      owl-cat-spritesheet_23: -725005975
+      owl-cat-spritesheet_24: -1219027231
+      owl-cat-spritesheet_25: 118843454
+      owl-cat-spritesheet_26: -1482251186
+      owl-cat-spritesheet_27: 1474102584
+      owl-cat-spritesheet_28: 422739767
+      owl-cat-spritesheet_29: -1625855192
+      owl-cat-spritesheet_3: -716449859
+      owl-cat-spritesheet_30: 457261645
+      owl-cat-spritesheet_31: -1721890419
+      owl-cat-spritesheet_32: -150955191
+      owl-cat-spritesheet_33: 583957621
+      owl-cat-spritesheet_34: 831432669
+      owl-cat-spritesheet_35: 461535084
+      owl-cat-spritesheet_36: -2059608576
+      owl-cat-spritesheet_37: 1121691998
+      owl-cat-spritesheet_38: 214366449
+      owl-cat-spritesheet_39: 987874588
+      owl-cat-spritesheet_4: 1180558024
+      owl-cat-spritesheet_40: -2104459737
+      owl-cat-spritesheet_41: 2028972518
+      owl-cat-spritesheet_42: 1573282716
+      owl-cat-spritesheet_43: 1556305309
+      owl-cat-spritesheet_44: -1128574334
+      owl-cat-spritesheet_45: -366213554
+      owl-cat-spritesheet_46: 1644856175
+      owl-cat-spritesheet_47: 154200276
+      owl-cat-spritesheet_48: -2104940038
+      owl-cat-spritesheet_49: 1000953428
+      owl-cat-spritesheet_5: 321426938
+      owl-cat-spritesheet_50: -402220149
+      owl-cat-spritesheet_51: -142785042
+      owl-cat-spritesheet_52: -803000522
+      owl-cat-spritesheet_53: 830138466
+      owl-cat-spritesheet_54: 476708279
+      owl-cat-spritesheet_55: 454696016
+      owl-cat-spritesheet_6: 197905592
+      owl-cat-spritesheet_7: -1309237896
+      owl-cat-spritesheet_8: 1991809906
+      owl-cat-spritesheet_9: -584096192
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
