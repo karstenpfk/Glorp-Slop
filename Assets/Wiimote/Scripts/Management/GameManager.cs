@@ -20,4 +20,21 @@ public class GameManager : MonoBehaviour
         grillInteractUI.SetActive( false );
         cuttingboardInteractUI.SetActive( false );
     }
+
+    private void Update ()
+    {
+        if ( currentGameState == GameState.slicing )
+        {
+            cuttingboardCamera.SetActive( true );
+            mainCamera.SetActive( false );
+            grillInteractUI.SetActive( false );
+            cuttingboardInteractUI.SetActive( false );
+        }
+
+        if ( currentGameState == GameState.game )
+        {
+            mainCamera.SetActive( true );
+            cuttingboardCamera.SetActive( false );
+        }
+    }
 }

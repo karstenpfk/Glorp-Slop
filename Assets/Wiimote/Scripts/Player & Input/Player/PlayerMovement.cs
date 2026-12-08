@@ -38,10 +38,8 @@ public class PlayerMovement : MonoBehaviour
     {
         Debug.Log( "Interact pressed!" );
 
-        if ( gameManager.cuttingboardInteractUI == true )
-        {
-            interactor.EnterSlicingGame();
-        } 
+        interactor.EnterSlicingGame();
+
     }
 
     public void Exit ()

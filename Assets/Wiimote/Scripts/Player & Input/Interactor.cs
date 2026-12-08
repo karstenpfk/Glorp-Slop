@@ -23,12 +23,12 @@ public class Interactor : MonoBehaviour
     }
     public void EnterSlicingGame ()
     {
-        gameManager.currentGameState = GameManager.GameState.slicing;
+        if ( gameManager.cuttingboardInteractUI == true )
+        {
+            gameManager.currentGameState = GameManager.GameState.slicing;
 
-        sliceMinigame.SetActive( true );
-
-        gameManager.cuttingboardCamera.SetActive( true );
-        gameManager.mainCamera.SetActive( false );
+            sliceMinigame.SetActive( true );
+        }
     }
     public void ExitSlicingGame ()
     {
@@ -36,8 +36,6 @@ public class Interactor : MonoBehaviour
 
         sliceMinigame.SetActive( false );
 
-        gameManager.mainCamera.SetActive( true );
-        gameManager.cuttingboardCamera.SetActive( false );
     }
 
 }
