@@ -260,6 +260,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 751bc5febf2d29d4d8af258dd47bbabf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SauceGame
+  cooldown: 3
+  CanSpawn: 0
   Prefab: {fileID: 1668357857}
   RayDistance: 100
   layerMask:
