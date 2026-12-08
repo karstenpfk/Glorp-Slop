@@ -11,6 +11,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float rotationSpeed;
 
     private GameManager gameManager;
+    private Interactor interactor;
     private Rigidbody rb;
     private Vector2 movement;
 
@@ -30,16 +31,26 @@ public class PlayerMovement : MonoBehaviour
         wiimote = InputSystem.GetDevice<WiimoteDevice>();
         rb = GetComponent<Rigidbody>();
         gameManager = FindFirstObjectByType<GameManager>();
+        interactor = FindFirstObjectByType<Interactor>();
     }
 
     public void Interact ()
     {
         Debug.Log( "Interact pressed!" );
+
+        if ( gameManager.cuttingboardInteractUI == true )
+        {
+            interactor.EnterSlicingGame();
+        } 
     }
 
     public void Exit ()
     {
         Debug.Log( "Exit pressed!" );
+        if ( gameManager.currentGameState != GameManager.GameState.game )
+        {
+            interactor.ExitSlicingGame();
+        }
     }
 
     public void Move ( InputAction.CallbackContext context )
