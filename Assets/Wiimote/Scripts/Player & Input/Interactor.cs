@@ -8,7 +8,6 @@ public class Interactor : MonoBehaviour
     [SerializeField] private GameObject sliceMinigame;
     public bool cuttingboardAccess;
     public bool grillAccess;
-
     private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("Grill"))

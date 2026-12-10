@@ -8,6 +8,8 @@ public class GameManager : MonoBehaviour
     public GameState currentGameState;
 
     public List<GameObject> burgerIngredients;
+
+    public GameObject interactionUI;
     public GameObject grillInteractUI;
     public GameObject cuttingboardInteractUI;
 
@@ -27,14 +29,14 @@ public class GameManager : MonoBehaviour
         {
             cuttingboardCamera.SetActive( true );
             mainCamera.SetActive( false );
-            grillInteractUI.SetActive( false );
-            cuttingboardInteractUI.SetActive( false );
+            interactionUI.SetActive(false);
         }
 
         if ( currentGameState == GameState.game )
         {
             mainCamera.SetActive( true );
             cuttingboardCamera.SetActive( false );
+            interactionUI.SetActive(true);
         }
     }
 }
