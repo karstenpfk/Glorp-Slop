@@ -6,13 +6,14 @@ public class Interactor : MonoBehaviour
     [SerializeField] private GameManager gameManager;
 
     [SerializeField] private GameObject sliceMinigame;
+    [SerializeField] private GameObject grillMinigame;
     public bool cuttingboardAccess;
     public bool grillAccess;
     private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("Grill"))
         {
-            gameManager.grillInteractUI.SetActive(true);
+            grillAccess = true;
         }
         if (other.gameObject.CompareTag("Cuttingboard"))
         {
@@ -31,18 +32,17 @@ public class Interactor : MonoBehaviour
     }
     public void EnterSlicingGame()
     {
-
         gameManager.currentGameState = GameManager.GameState.slicing;
-
         sliceMinigame.SetActive(true);
-
     }
     public void ExitSlicingGame()
     {
         gameManager.currentGameState = GameManager.GameState.game;
-
         sliceMinigame.SetActive(false);
-
     }
-
+    public void EnterGrillGame()
+    {
+        gameManager.currentGameState = GameManager.GameState.grill;
+        grillMinigame.SetActive(true);
+    }
 }
