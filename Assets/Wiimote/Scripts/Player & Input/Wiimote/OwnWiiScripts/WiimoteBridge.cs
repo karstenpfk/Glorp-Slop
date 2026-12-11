@@ -76,10 +76,5 @@ public class WiimoteBridge : MonoBehaviour
         }
 
         InputSystem.QueueStateEvent( device, state );
-        if ( device.a.wasPressedThisFrame )
-            Debug.Log( "WIIMOTE A - INTERACT" );
-
-        if ( device.b.wasPressedThisFrame )
-            Debug.Log( "WIIMOTE B - EXIT" );
     }
 }
