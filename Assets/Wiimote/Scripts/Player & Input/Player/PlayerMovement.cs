@@ -11,8 +11,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float rotationSpeed;
 
     private GameManager gameManager;
+    private PlayerState playerState;
     private Interactor interactor;
     private Rigidbody rb;
+    private Animator animator;
     private Vector2 movement;
 
     private void Update ()
@@ -26,20 +28,24 @@ public class PlayerMovement : MonoBehaviour
         if ( wiimote.b.wasPressedThisFrame )
             Exit();
     }
-    private void Awake ()
+    // Add this to Awake() to ensure animator is assigned:
+    private void Awake()
     {
         wiimote = InputSystem.GetDevice<WiimoteDevice>();
         rb = GetComponent<Rigidbody>();
         gameManager = FindFirstObjectByType<GameManager>();
         interactor = FindFirstObjectByType<Interactor>();
+        animator = GetComponent<Animator>(); // Ensure animator is assigned
     }
 
     public void Interact ()
     {
         Debug.Log( "Interact pressed!" );
 
-        interactor.EnterSlicingGame();
-
+        if (interactor.cuttingboardAccess == true)
+        {
+            interactor.EnterSlicingGame();
+        }
     }
 
     public void Exit ()
@@ -51,10 +57,12 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    public void Move ( InputAction.CallbackContext context )
+    public void Move(InputAction.CallbackContext context)
     {
         movement = context.ReadValue<Vector2>();
-        //Debug.Log( "Joystick movement: " + movement );
+        bool isWalking = movement.sqrMagnitude > 0.01f;
+        if (animator != null)
+            animator.SetBool("Walking", isWalking);
     }
 
     public void AddIngredient ( GameObject ingredient )
@@ -62,18 +70,23 @@ public class PlayerMovement : MonoBehaviour
         gameManager.burgerIngredients.Add( ingredient );
     }
 
-    private void FixedUpdate ()
+    // Also, in FixedUpdate, ensure walking is set to false if movement is zero (in case Move is not called):
+    private void FixedUpdate()
     {
-        Vector3 direction = new Vector3( movement.x, 0f, movement.y );
+        Vector3 direction = new Vector3(movement.x, 0f, movement.y);
 
-        if ( direction != Vector3.zero )
+        if (direction != Vector3.zero)
         {
-            Quaternion targetRotation = Quaternion.LookRotation( direction, Vector3.up );
-            rb.rotation = Quaternion.Slerp( rb.rotation, targetRotation, rotationSpeed * Time.fixedDeltaTime );
+            Quaternion targetRotation = Quaternion.LookRotation(direction, Vector3.up);
+            rb.rotation = Quaternion.Slerp(rb.rotation, targetRotation, rotationSpeed * Time.fixedDeltaTime);
         }
 
         rb.MovePosition(
             rb.position + direction * playerSpeed * Time.fixedDeltaTime
         );
+
+        // Ensure walking is false if not moving
+        if (animator != null)
+            animator.SetBool("Walking", movement.sqrMagnitude > 0.01f);
     }
 }

@@ -1,40 +1,47 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class Interactor : MonoBehaviour
 {
     [SerializeField] private GameManager gameManager;
 
     [SerializeField] private GameObject sliceMinigame;
-    private void OnTriggerEnter ( Collider other )
+    public bool cuttingboardAccess;
+    public bool grillAccess;
+    private void OnTriggerEnter(Collider other)
     {
-        if ( other.gameObject.CompareTag( "Grill" ) )
+        if (other.gameObject.CompareTag("Grill"))
         {
-            gameManager.grillInteractUI.SetActive( true );
+            gameManager.grillInteractUI.SetActive(true);
         }
-        if ( other.gameObject.CompareTag( "Cuttingboard" ) )
+        if (other.gameObject.CompareTag("Cuttingboard"))
         {
-            gameManager.cuttingboardInteractUI.SetActive( true );
+            cuttingboardAccess = true;
         }
     }
-    private void OnTriggerExit ( Collider other )
+    private void Update()
     {
-        gameManager.grillInteractUI.SetActive( false );
-        gameManager.cuttingboardInteractUI.SetActive( false );
+        gameManager.cuttingboardInteractUI.SetActive(cuttingboardAccess);
+        gameManager.grillInteractUI.SetActive(grillAccess);
     }
-    public void EnterSlicingGame ()
+    private void OnTriggerExit(Collider other)
     {
-        if ( gameManager.cuttingboardInteractUI == true )
-        {
-            gameManager.currentGameState = GameManager.GameState.slicing;
+        gameManager.grillInteractUI.SetActive(false);
+        cuttingboardAccess = false;
+    }
+    public void EnterSlicingGame()
+    {
 
-            sliceMinigame.SetActive( true );
-        }
+        gameManager.currentGameState = GameManager.GameState.slicing;
+
+        sliceMinigame.SetActive(true);
+
     }
-    public void ExitSlicingGame ()
+    public void ExitSlicingGame()
     {
         gameManager.currentGameState = GameManager.GameState.game;
 
-        sliceMinigame.SetActive( false );
+        sliceMinigame.SetActive(false);
 
     }
 
