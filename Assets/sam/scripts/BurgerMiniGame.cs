@@ -10,12 +10,15 @@ public class BurgerMiniGame : MonoBehaviour
     [SerializeField] Transform point1;
     [SerializeField] Transform point2;
     [SerializeField] GameObject bouwnse;
+    [SerializeField] ItemData item;
+    Inventory inventory;
     float countDownMaxTime;
     bool forward;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start(){
 
+        inventory = FindAnyObjectByType<Inventory>();
         countDownMaxTime = countDownTime;
     }
 
@@ -57,6 +60,7 @@ public class BurgerMiniGame : MonoBehaviour
         else if(timePro < 0.55f && timePro > 0.45f){
 
             burger.transform.rotation = Quaternion.Euler(180, 0, 0);
+            inventory.PickUpItem(item);
             
         }
         else if(timePro < 0.45f){
