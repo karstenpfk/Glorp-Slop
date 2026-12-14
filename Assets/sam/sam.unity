@@ -3091,15 +3091,28 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1868231391114182694, guid: a7cad4afa3273f0478094d3038692fce, type: 3}
+      propertyPath: m_Name
+      value: burger point
+      objectReference: {fileID: 0}
     - target: {fileID: 7583676836021558681, guid: a7cad4afa3273f0478094d3038692fce, type: 3}
       propertyPath: m_Name
       value: burgerflip
       objectReference: {fileID: 0}
+    - target: {fileID: 8647273538805126011, guid: a7cad4afa3273f0478094d3038692fce, type: 3}
+      propertyPath: burgerSelect
+      value: 
+      objectReference: {fileID: 6329133080261368862}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a7cad4afa3273f0478094d3038692fce, type: 3}
+--- !u!1 &6329133080261368862 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7807560174033907054, guid: a7cad4afa3273f0478094d3038692fce, type: 3}
+  m_PrefabInstance: {fileID: 6329133080261368861}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
