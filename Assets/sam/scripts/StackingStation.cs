@@ -9,16 +9,27 @@ public class StackingStation : MonoBehaviour
     [SerializeField] private RecipeData recept2;
     Inventory inventory;
     [SerializeField] private ItemData tempAdd;
+    [SerializeField] private List<Transform> displayPoints = new List<Transform>();
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
+    void Start(){
+
         inventory = FindAnyObjectByType<Inventory>();
+    }
+    
+    public void Interact(){
+
+        if (inventory.isHoldingItem == true){
+
+            AddIng(inventory.item);
+            inventory.UseItem();
+        }
     }
 
     public void AddIng(ItemData itemData) { 
     
         list1.Add(itemData.itemName);
+        Instantiate(itemData.model, displayPoints[list1.Count -1].transform);
 
         if (CompareLists(list1, recept1.ingredientenLijst) == true){
 
@@ -36,7 +47,7 @@ public class StackingStation : MonoBehaviour
     {
         if (Keyboard.current.tKey.wasPressedThisFrame){
 
-            AddIng(tempAdd);      
+            Interact();
         }
     }
 

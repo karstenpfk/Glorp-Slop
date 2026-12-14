@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: brood
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: brood
-  model: {fileID: 7657576565027582107, guid: 84dca562d87ed8741915db97fbf80e71, type: 3}
+  model: {fileID: 6900599694079383983, guid: 73e9d382128ce8542a076f75be3d5de6, type: 3}
