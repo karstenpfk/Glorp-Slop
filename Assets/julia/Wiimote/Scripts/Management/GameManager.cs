@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
 
     public GameObject mainCamera;
     public GameObject cuttingboardCamera;
+    public GameObject grillCamera;
     private void Start ()
     {
         currentGameState = GameState.game;
@@ -31,11 +32,18 @@ public class GameManager : MonoBehaviour
             mainCamera.SetActive( false );
             interactionUI.SetActive(false);
         }
+        if ( currentGameState == GameState.grill )
+        {
+            grillCamera.SetActive( true );
+            mainCamera.SetActive( false );
+            interactionUI.SetActive( false );
+        }
 
         if ( currentGameState == GameState.game )
         {
             mainCamera.SetActive( true );
             cuttingboardCamera.SetActive( false );
+            grillCamera.SetActive( false );
             interactionUI.SetActive(true);
         }
     }

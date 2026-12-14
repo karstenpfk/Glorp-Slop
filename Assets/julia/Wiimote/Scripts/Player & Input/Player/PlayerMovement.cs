@@ -6,6 +6,9 @@ using WiimoteApi;
 [RequireComponent( typeof( Rigidbody ) )]
 public class PlayerMovement : MonoBehaviour
 {
+    public static PlayerMovement Instance { get; private set; }
+    public bool InteractTriggered { get; private set; }
+
     private WiimoteDevice wiimote;
     [SerializeField] private float playerSpeed;
     [SerializeField] private float rotationSpeed;
@@ -13,6 +16,7 @@ public class PlayerMovement : MonoBehaviour
     private GameManager gameManager;
     private PlayerState playerState;
     private Interactor interactor;
+    private BurgerMiniGame burgerMiniGame;
     private Rigidbody rb;
     [SerializeField] private Animator animator;
     private Vector2 movement;
@@ -45,6 +49,7 @@ public class PlayerMovement : MonoBehaviour
 
         if ( animator == null )
             Debug.LogWarning( "Animator not found on Player!" );
+
     }
 
     public void Interact ()
@@ -55,6 +60,15 @@ public class PlayerMovement : MonoBehaviour
         {
             interactor.EnterSlicingGame();
         }
+        if ( interactor.grillAccess == true )
+        {
+            interactor.EnterGrillGame();
+        }
+
+        if (gameManager.currentGameState == GameManager.GameState.grill )
+        {
+            //burgerMiniGame.BurgerFlip( newWidth );
+        }
     }
 
     public void Exit ()
@@ -62,7 +76,7 @@ public class PlayerMovement : MonoBehaviour
         Debug.Log( "Exit pressed!" );
         if ( gameManager.currentGameState != GameManager.GameState.game )
         {
-            interactor.ExitSlicingGame();
+            interactor.ExitMinigame();
         }
     }
 

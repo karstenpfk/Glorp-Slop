@@ -27,22 +27,23 @@ public class Interactor : MonoBehaviour
     }
     private void OnTriggerExit(Collider other)
     {
-        gameManager.grillInteractUI.SetActive(false);
         cuttingboardAccess = false;
+        grillAccess = false;
     }
     public void EnterSlicingGame()
     {
         gameManager.currentGameState = GameManager.GameState.slicing;
         sliceMinigame.SetActive(true);
     }
-    public void ExitSlicingGame()
-    {
-        gameManager.currentGameState = GameManager.GameState.game;
-        sliceMinigame.SetActive(false);
-    }
     public void EnterGrillGame()
     {
         gameManager.currentGameState = GameManager.GameState.grill;
         grillMinigame.SetActive(true);
+    }
+    public void ExitMinigame()
+    {
+        gameManager.currentGameState = GameManager.GameState.game;
+        grillMinigame.SetActive(false);
+        sliceMinigame.SetActive(false);
     }
 }
