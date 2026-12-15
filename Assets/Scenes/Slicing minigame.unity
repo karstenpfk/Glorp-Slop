@@ -907,7 +907,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -1040,6 +1040,10 @@ PrefabInstance:
       propertyPath: trail
       value: 
       objectReference: {fileID: 1375173543}
+    - target: {fileID: 7965204175458035244, guid: d1a6d284610a2ec43a6fbda535e82f4b, type: 3}
+      propertyPath: spawnButton
+      value: 
+      objectReference: {fileID: 7435960006701318427, guid: aa2830fc98e3a094ea4f9509ac3c56e8, type: 3}
     - target: {fileID: 8383092973567932984, guid: d1a6d284610a2ec43a6fbda535e82f4b, type: 3}
       propertyPath: m_Name
       value: MouseSwipe

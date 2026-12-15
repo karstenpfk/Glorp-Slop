@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using EzySlice;
+using WiimoteApi;
 
 public class ClickAndSlash : MonoBehaviour
 {
@@ -9,12 +10,19 @@ public class ClickAndSlash : MonoBehaviour
     [SerializeField] private Material SliceMaterial;
     [SerializeField] private LayerMask sliceLayer;
     [SerializeField] private float distanceFromCamera;
+    [SerializeField] private int requiredHulls = 6;
 
     private Camera Cam;
     private TrailRenderer trailRenderer;
     private Vector3 startPos;
     private Vector3 endPos;
     [SerializeField] private List<GameObject> hitObjects = new List<GameObject>();
+
+    private readonly List<GameObject> hullPieces = new List<GameObject>();
+    private bool hullGoalReached;
+    public GameObject spawnButton;
+    private const string UpperName = "Upper_Hull";
+    private const string LowerName = "Lower_Hull";
 
 
     void Start()
@@ -35,9 +43,6 @@ public class ClickAndSlash : MonoBehaviour
             if (Physics.Raycast(ray, out RaycastHit hit))
             {
                 startPos = hit.point;
-                //Debug.DrawLine(startPos, startPos + (Vector3.up * 2f), Color.blue, 1f);
-                //GameObject.CreatePrimitive(PrimitiveType.Sphere).transform.position = startPos;
-
                 hitObjects.Clear();
                 trailRenderer.gameObject.transform.position = startPos;
                 trailRenderer.Clear();
@@ -46,7 +51,7 @@ public class ClickAndSlash : MonoBehaviour
 
                 if (hit.collider.gameObject.layer == LayerMask.NameToLayer("Slice"))
                 {
-                    if(!hitObjects.Contains(hit.collider.gameObject))
+                    if (!hitObjects.Contains(hit.collider.gameObject))
                     {
                         hitObjects.Add(hit.collider.gameObject);
                     }
@@ -71,43 +76,15 @@ public class ClickAndSlash : MonoBehaviour
         }
         else if (Mouse.current.leftButton.wasReleasedThisFrame)
         {
-            if(hitObjects.Count > 0)
+            if (hitObjects.Count > 0)
             {
                 Slice(startPos, endPos);
-                
+
             }
         }
 
-            //if (Mouse.current.leftButton.wasPressedThisFrame)
-            //{
-            //    Debug.Log("Start");
-            //    startPos = Mouse.current.position.ReadValue();
-            //    hitObjects.Clear();
-            //    trail.position = ray.GetPoint(1f);
-            //    trail.GetComponent<TrailRenderer>().Clear();
-            //}
-            //else if (Mouse.current.leftButton.isPressed)
-            //{
-            //    Debug.Log("bezig");
-            //    trail.position = ray.GetPoint(1f);
-            //    Debug.DrawRay(ray.origin, ray.direction * 20f, Color.red, 1f);
 
-            //    if (Physics.Raycast(ray, out RaycastHit hit))
-            //    {
-            //        Debug.Log("Hit: " + hit.collider.name);
-            //        if (!hitObjects.Contains(hit.collider.gameObject))
-            //        {
-            //            hitObjects.Add(hit.collider.gameObject);
-            //        }
-            //    }
-            //}
-            //else if (Mouse.current.leftButton.wasReleasedThisFrame)
-            //{
-            //    Debug.Log("klaar");
-            //    Slice(Mouse.current.position.ReadValue());
-            //}
-
-        }
+    }
 
 
     void Slice(Vector3 StartPoint, Vector3 EndPoint)
@@ -119,22 +96,22 @@ public class ClickAndSlash : MonoBehaviour
         }
 
 
-        
+
 
         foreach (GameObject blok in hitObjects)
         {
-            Vector3 dir  = (EndPoint -StartPoint).normalized;
+            Vector3 dir = (EndPoint - StartPoint).normalized;
 
             Debug.DrawRay(StartPoint, dir, Color.magenta, 5f);
 
             Vector3 Normal = Vector3.Cross(dir, Cam.transform.forward).normalized;
 
-            if(blok != null)
+            if (blok != null)
             {
                 GameObject[] Pieces = blok.SliceInstantiate(StartPoint, Normal, SliceMaterial);
-           
-            
-                if (Pieces.Length == 0) return ;
+
+
+                if (Pieces.Length == 0) return;
 
                 foreach (GameObject pieces in Pieces)
                 {
@@ -146,6 +123,31 @@ public class ClickAndSlash : MonoBehaviour
                 }
                 Destroy(blok);
 
+
+            }
+        }
+      CheckHulls();
+    }
+    void CheckHulls()
+    {
+        if (hullGoalReached) return;
+
+        int upper = 0;
+        int lower = 0;
+
+        MeshFilter[] filters = FindObjectsByType<MeshFilter>(FindObjectsSortMode.None);
+        foreach (MeshFilter mf in filters)
+        {
+            if (mf.gameObject.name == UpperName) upper++;
+            else if (mf.gameObject.name == LowerName) lower++;
+        }
+        int total = upper + lower;
+            
+        if (total >= requiredHulls)
+        {
+            hullGoalReached = true;
+            if(spawnButton != null){
+                spawnButton.SetActive(true);
             }
         }
     }
