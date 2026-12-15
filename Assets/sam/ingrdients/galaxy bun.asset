@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9ad47c2944c15314b98e5e3f196bbba3, type: 3}
-  m_Name: brood
+  m_Name: galaxy bun
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  itemName: brood
-  model: {fileID: 6900599694079383983, guid: 73e9d382128ce8542a076f75be3d5de6, type: 3}
+  itemName: galaxy bun
+  model: {fileID: 0}
