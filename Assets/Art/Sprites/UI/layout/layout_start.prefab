@@ -1523,7 +1523,7 @@ GameObject:
   - component: {fileID: 3430263883970599068}
   - component: {fileID: 6626434767020039755}
   m_Layer: 5
-  m_Name: textbox
+  m_Name: borders
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1582,7 +1582,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8194396601269790682, guid: 54f246170519bf9408341342bfdaedd7, type: 3}
+  m_Sprite: {fileID: 352829138973047887, guid: 91e55dfe1a73cbd418dddf73898d5500, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1683,7 +1683,7 @@ GameObject:
   - component: {fileID: 455274478713410623}
   - component: {fileID: 2565647747102561278}
   m_Layer: 5
-  m_Name: textbox background
+  m_Name: background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1706,7 +1706,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -9, y: -9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &455274478713410623
 CanvasRenderer:
@@ -1736,8 +1736,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3925137816317846140, guid: 3a43ac64d4f407945b8f75227c5986d9, type: 3}
-  m_Type: 1
+  m_Sprite: {fileID: 5056749069868002262, guid: 52ad9571bbfd76a4982184969a2a4619, type: 3}
+  m_Type: 2
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
