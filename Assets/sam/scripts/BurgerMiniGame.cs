@@ -24,7 +24,7 @@ public class BurgerMiniGame : MonoBehaviour
     [SerializeField] Transform spawnPoint;
     [SerializeField] GameObject burgerSelectorPref;
     [SerializeField] List<RectTransform> selSpawnPoints;
-    GameObject burgerSelect;
+    [SerializeField] GameObject burgerSelect;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start(){
@@ -38,7 +38,6 @@ public class BurgerMiniGame : MonoBehaviour
         if (burgerSelected == false){
             
             curBurger++;
-            Debug.Log("up");
             ValueChange();
         }
     }
@@ -48,7 +47,6 @@ public class BurgerMiniGame : MonoBehaviour
         if (burgerSelected == false){
 
             curBurger--;
-            Debug.Log("douwn");
             ValueChange();
         }
     }
