@@ -80,7 +80,17 @@ public class PlayerMovement : MonoBehaviour
             //burgerMiniGame.BurgerFlip( newWidth );
         }
     }
+    public void MiniGameInteract ()
+    {
+        Debug.Log( "MiniGame Interact pressed!" );
 
+        BurgerMiniGame miniGame = FindFirstObjectByType<BurgerMiniGame>();
+
+        if ( miniGame != null )
+        {
+            miniGame.ButonPres();
+        }
+    }
     public void Exit ()
     {
         Debug.Log( "Exit pressed!" );
