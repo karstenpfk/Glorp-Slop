@@ -35,6 +35,16 @@
                     "interactions": "",
                     "initialStateCheck": true,
                     "priority": 0
+                },
+                {
+                    "name": "d-pad move",
+                    "type": "Value",
+                    "id": "ff53a191-96bd-44f1-ad0f-eb8f077e9ef4",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -70,6 +80,61 @@
                     "action": "Exit",
                     "isComposite": false,
                     "isPartOfComposite": false
+                },
+                {
+                    "name": "2D Vector",
+                    "id": "4c11cf2f-89bc-4a5e-a9f9-ff190ed7cc77",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "d-pad move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "up",
+                    "id": "7d1c454e-b412-4b36-a176-a38631fc214f",
+                    "path": "<Wiimote>/d_up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "d-pad move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "down",
+                    "id": "ecd19c18-dfa6-4424-a174-26bad12fad07",
+                    "path": "<Wiimote>/d_down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "d-pad move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "left",
+                    "id": "3142ecb0-3347-48df-8800-1803fde32e22",
+                    "path": "<Wiimote>/d_left",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "d-pad move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "right",
+                    "id": "40aadbe3-4077-47a8-a194-4336fdb33755",
+                    "path": "<Wiimote>/d_right",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "d-pad move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
                 }
             ]
         }

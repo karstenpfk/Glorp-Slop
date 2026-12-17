@@ -26,7 +26,12 @@ public class BurgerMiniGame : MonoBehaviour
     [SerializeField] List<RectTransform> selSpawnPoints;
     [SerializeField] GameObject burgerSelect;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private PlayerMovement playerMovement; // julias edit
+
+    private void Awake ()
+    {
+        playerMovement = FindFirstObjectByType<PlayerMovement>();
+    }
     void Start(){
 
         inventory = FindAnyObjectByType<Inventory>();
@@ -64,54 +69,61 @@ public class BurgerMiniGame : MonoBehaviour
         }
     }
     // Update is called once per frame
-    void Update(){
 
-        if (burgerSelected){
-
-            if (countDownTime > 0 && forward == false){
-
+    void Update ()
+    {
+        if ( burgerSelected )
+        {
+            if ( countDownTime > 0 && forward == false )
+            {
                 countDownTime -= Time.deltaTime;
             }
-            else if (countDownTime <= 0 && forward == false){
-
+            else if ( countDownTime <= 0 && forward == false )
+            {
                 forward = true;
             }
-            else if (countDownTime < countDownMaxTime && forward == true){
-
+            else if ( countDownTime < countDownMaxTime && forward == true )
+            {
                 countDownTime += Time.deltaTime;
             }
-            else if (countDownTime >= countDownMaxTime && forward == true){
-
+            else if ( countDownTime >= countDownMaxTime && forward == true )
+            {
                 forward = false;
             }
 
-            float newWidth = (float)countDownTime / countDownMaxTime;
-            bouwnse.transform.rotation = Quaternion.Lerp(point2.rotation, point1.rotation, newWidth);
+            float newWidth = (float) countDownTime / countDownMaxTime;
+            bouwnse.transform.rotation = Quaternion.Lerp(
+                point2.rotation, point1.rotation, newWidth
+            );
 
-            if (Keyboard.current.aKey.wasPressedThisFrame && flip == true){
-
+            if ( playerMovement != null &&
+                playerMovement.InteractPressed && flip == true )
+            {
                 flip = false;
-                BurgerFlip(newWidth);
+                BurgerFlip( newWidth );
             }
         }
 
-        if (Keyboard.current.aKey.wasPressedThisFrame) {
-
+        if ( playerMovement != null && playerMovement.InteractPressed )
+        {
             burgerSelected = true;
         }
 
-        if (Keyboard.current.leftArrowKey.wasPressedThisFrame){
-            
+        if ( Keyboard.current != null &&
+            Keyboard.current.leftArrowKey.wasPressedThisFrame )
+        {
             OnSelectLeft();
         }
 
-        if (Keyboard.current.rightArrowKey.wasPressedThisFrame) { 
-        
+        if ( Keyboard.current != null &&
+            Keyboard.current.rightArrowKey.wasPressedThisFrame )
+        {
             OnSelectRight();
         }
     }
 
-    
+
+
 
     public void BurgerFlip(float timePro) { 
     

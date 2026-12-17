@@ -20,6 +20,9 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody rb;
     [SerializeField] private Animator animator;
     private Vector2 movement;
+    public bool InteractPressed =>
+
+    wiimote != null && wiimote.a.wasPressedThisFrame;
 
     private void Update ()
     {
@@ -31,11 +34,18 @@ public class PlayerMovement : MonoBehaviour
 
         if ( wiimote.b.wasPressedThisFrame )
             Exit();
+
+    {
+        if ( wiimote == null )
+            wiimote = InputSystem.GetDevice<WiimoteDevice>();
+
+        if ( wiimote != null && wiimote.a.wasPressedThisFrame )
+            Debug.Log( "UNITY RECEIVED WIIMOTE A!" );
     }
-    // Add this to Awake() to ensure animator is assigned:
+}
     private void Awake ()
     {
-        wiimote = InputSystem.GetDevice<WiimoteDevice>();
+        //wiimote = InputSystem.GetDevice<WiimoteDevice>(); 
         rb = GetComponent<Rigidbody>();
 
         gameManager = FindFirstObjectByType<GameManager>();

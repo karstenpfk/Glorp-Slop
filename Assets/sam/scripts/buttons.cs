@@ -9,7 +9,7 @@ public class buttons : MonoBehaviour
 
     public void StartGame(){
 
-        SceneManager.LoadScene("sam");
+        SceneManager.LoadScene("Playerscene");
     }
 
     public void QuitGame(){

@@ -21,6 +21,10 @@ public struct WiimoteState : IInputStateTypeInfo
     [InputControl( name = "minus", layout = "Button", bit = 5 )]
     [InputControl( name = "home", layout = "Button", bit = 6 )]
     [InputControl( name = "up", layout = "Button", bit = 7 )]
+    [InputControl( name = "down", layout = "Button", bit = 8 )]
+    [InputControl( name = "left", layout = "Button", bit = 9 )]
+    [InputControl( name = "right", layout = "Button", bit = 10 )]
+
     public uint buttons;
 
     [FieldOffset( 4 )] public float accelX;
@@ -36,6 +40,7 @@ public struct WiimoteState : IInputStateTypeInfo
 [InputControlLayout( stateType = typeof( WiimoteState ) )]
 public class WiimoteDevice : InputDevice
 {
+
     public ButtonControl a { get; private set; }
     public ButtonControl b { get; private set; }
     public ButtonControl one { get; private set; }
@@ -43,7 +48,10 @@ public class WiimoteDevice : InputDevice
     public ButtonControl plus { get; private set; }
     public ButtonControl minus { get; private set; }
     public ButtonControl home { get; private set; }
-    public ButtonControl up { get; private set; }
+    public ButtonControl d_up { get; private set; }
+    public ButtonControl d_down { get; private set; }
+    public ButtonControl d_left { get; private set; }
+    public ButtonControl d_right { get; private set; }
 
     public StickControl nunchuckStick { get; private set; }
 
@@ -58,7 +66,10 @@ public class WiimoteDevice : InputDevice
         plus = GetChildControl<ButtonControl>( "plus" );
         minus = GetChildControl<ButtonControl>( "minus" );
         home = GetChildControl<ButtonControl>( "home" );
-        up = GetChildControl<ButtonControl>( "up" );
+        d_up = GetChildControl<ButtonControl>( "up" );
+        d_down = GetChildControl<ButtonControl>( "down" );
+        d_left = GetChildControl<ButtonControl>( "left" );
+        d_right = GetChildControl<ButtonControl>( "right" );
 
         nunchuckStick = GetChildControl<StickControl>( "nunchuckStick" );
     }
